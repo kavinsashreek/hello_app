@@ -1,4 +1,4 @@
-package com.kavin.helloapp;
+package kavin.helloapp;
 
 class UC5EnhancedForLoop {
     public static void main(String[] args) {

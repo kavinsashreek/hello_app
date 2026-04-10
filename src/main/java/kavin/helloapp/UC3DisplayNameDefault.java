@@ -1,4 +1,4 @@
-package com.kavin.helloapp;
+package kavin.helloapp;
 
 class UC3DisplayNameDefault {
     public static void main(String[] args) {

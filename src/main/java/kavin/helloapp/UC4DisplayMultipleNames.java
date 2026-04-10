@@ -1,4 +1,4 @@
-package com.kavin.helloapp;
+package kavin.helloapp;
 
 class UC4DisplayMultipleNames {
     public static void main(String[] args) {
